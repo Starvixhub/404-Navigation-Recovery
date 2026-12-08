@@ -211,7 +211,7 @@ See [`LICENSE`](https://github.com/Starvixhub/ABYSS-Dark/blob/main/LICENSE) for 
 
 ## Design & Development
 
-**StarvixHub**
+**StarvixHub** | **StarvixDev**
 
 Designed & Developed by **Sina Rezaei**.
 
